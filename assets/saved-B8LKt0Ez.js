@@ -1,0 +1,1 @@
+var e=(e,t)=>e.saved?.includes(t)?e:{...e,saved:[...e.saved??[],t]};function t(e,t){if(!e.saved?.includes(t))return e;let{saved:n,...r}=e,i=n.filter(e=>e!==t);return i.length?{...r,saved:i}:r}export{e as n,t};
